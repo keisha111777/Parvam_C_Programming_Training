@@ -1,0 +1,7 @@
+===== STUDENT DETAILS =====
+
+Roll: 1
+Name: keisha
+Branch: AIML
+Marks: 0.00
+-------------------------

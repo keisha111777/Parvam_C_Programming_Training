@@ -1,0 +1,1 @@
+//Assignment-Print string using pointer
